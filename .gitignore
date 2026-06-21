@@ -1,0 +1,8 @@
+# OS / エディタ生成ファイル
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+
+# Node（確認用サーバーを動かしたときのもの）
+node_modules/
